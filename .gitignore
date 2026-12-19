@@ -225,3 +225,8 @@ data/
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
+
+space/
+make_space_data.py
+
+.vscode/ 
